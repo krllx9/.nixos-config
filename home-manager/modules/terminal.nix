@@ -34,11 +34,5 @@
       color7 = "#b5bfe2";
       color15 = "#a5adce";
     };
-    extraConfig = ''
-      symbol_map U+F000-U+F8FF Font Awesome 7 Free
-      symbol_map U+F0000-U+FFFFF Font Awesome 7 Free
-      symbol_map U+F120,U+F2DB Font Awesome 7 Free Solid
-      symbol_map U+F17C Font Awesome 7 Brands
-    '';
   };
 }

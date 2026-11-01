@@ -2,7 +2,6 @@
 
 {
   networking.hostName = "nixos";
-
   networking.wireless.iwd.enable = true;
   networking.networkmanager = {
     enable = true;

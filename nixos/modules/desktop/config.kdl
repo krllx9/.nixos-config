@@ -1,4 +1,5 @@
 input {
+    disable-power-key-handling
     keyboard {
         xkb {
             layout "us,ru"
@@ -49,8 +50,9 @@ window-rule {
 }
 
 
-spawn-at-startup "waybar";
-spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+spawn-at-startup "waybar"
+spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
+spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"
 spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
 spawn-at-startup "mako"
 
@@ -62,11 +64,15 @@ binds {
     Mod+Shift+Space { toggle-window-floating; }
     Mod+E { spawn "thunar"; }
     Mod+T { spawn "Telegram"; }
+    Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
 
     Mod+Left { focus-column-left; }
     Mod+Right { focus-column-right; }
     Mod+Up { focus-window-up; }
     Mod+Down { focus-window-down; }
+
+    Mod+Page_Down { focus-workspace-down; }
+    Mod+Page_Up   { focus-workspace-up; }
 
     Mod+Shift+Left { move-column-left; }
     Mod+Shift+Right { move-column-right; }
@@ -84,4 +90,10 @@ binds {
     XF86AudioLowerVolume { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
     XF86AudioMute { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
     XF86AudioMicMute { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
+    XF86AudioPlay { spawn "playerctl" "play-pause"; }
+    XF86AudioPause { spawn "playerctl" "pause"; }
+    XF86AudioNext { spawn "playerctl" "next"; }
+    XF86AudioPrev { spawn "playerctl" "previous"; }
+    XF86AudioStop { spawn "playerctl" "stop"; }
+    XF86PowerOff { spawn "wlogout"; }
 }

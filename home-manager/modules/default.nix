@@ -10,5 +10,6 @@
     ./customization.nix
     ./services.nix
     ./git.nix
+    ./wlogout.nix
   ];
 }

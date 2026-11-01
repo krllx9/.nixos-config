@@ -3,7 +3,7 @@
   programs.helix = {
     enable = true;
     settings = {
-      theme = "penumbra+";
+      theme = "catppuccin_mocha";
       editor = {
         line-number = "relative";
         clipboard-provider = "wayland";
