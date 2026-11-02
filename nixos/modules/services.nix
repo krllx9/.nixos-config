@@ -3,7 +3,21 @@
 {
   services.auto-cpufreq.enable = true;  
   services.gvfs.enable = true; 
-  services.tumbler.enable = true; 
+  services.tumbler.enable = true;
+  services.power-profiles-daemon.enable = false;
+  services.tlp.enable = true;
+  services.tlp.settings = {
+    CPU_SCALING_GOVERNOR_ON_AC = "";
+    CPU_SCALING_GOVERNOR_ON_BAT = "";
+    CPU_ENERGY_PERF_POLICY_ON_AC = "";
+    CPU_ENERGY_PERF_POLICY_ON_BAT = "";
+    DISK_DEVICES = "nvme0n1 sda";
+    DISK_APM_LEVEL_ON_AC = "254 254";
+    DISK_APM_LEVEL_ON_BAT = "128 128";
+    USB_AUTOSUSPEND = 1;
+    WIFI_PWR_ON_AC = "off";
+    WIFI_PWR_ON_BAT = "on";
+  };
   services.greetd = {
     enable = true;
     settings = {

@@ -1,0 +1,38 @@
+{ config, pkgs, ... }:
+
+{
+  home.packages = with pkgs; [
+    nushell
+    starship
+    fastfetch
+  ];
+
+  programs.nushell = {
+    enable = true;
+    loadSessionVariables = true;
+      
+    configFile.text = ''
+      $env.config.show_banner = false
+      $env.config.completions = {
+        algorithm: "prefix"
+        quick: true
+      }
+      
+      $env.config.highlight_resolved_externals = true
+      
+      if $nu.is-interactive { fastfetch }
+    '';
+
+    envFile.text = ''
+      $env.EDITOR = "hx"
+      $env.VISUAL = "hx"
+    '';
+  };
+
+  xdg.configFile."starship.toml".source = ./theme.toml;
+
+  programs.starship = {
+    enable = true;
+    enableNushellIntegration = true; 
+  };
+}

@@ -1,20 +1,13 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
-    chromium
-    thunar
-    telegram-desktop
-    cargo rustc rustfmt rust-analyzer go lldb lazygit
+    chromium thunar telegram-desktop libreoffice
+    cargo rustc rustfmt rust-analyzer lldb lazygit
+    go gopls delve golangci-lint-langserver
+    nil nixd
     papirus-icon-theme phinger-cursors
-    seahorse gnupg
-    wl-clipboard cliphist
-    celluloid imv
-    btop
-    playerctl
-        
-    (wrapOBS {
-      plugins = with pkgs.obs-studio-plugins; [
-        wlrobs
-      ];
-    })
+    seahorse gnupg celluloid imv
+    wl-clipboard cliphist swaybg playerctl
+    btop vhs lazygit superfile
+    ripgrep fd bat nushell starship
   ];
 }

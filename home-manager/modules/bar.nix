@@ -89,37 +89,61 @@
         min-height: 0;
       }
       #waybar {
-        background-color: #1e1e2e; /* Catppuccin Frappe Base */
+        background-color: #1e1e2e;
       }
+  
       #workspaces, #window, #clock, #battery, #pulseaudio, #network, #language, #backlight, #keyboard-state, #tray {
-        background-color: #414559; /* Catppuccin Frappe Surface1 */
         padding: 4px 10px;
         margin: 4px 0px;
-        color: #c6d0f5; /* Catppuccin Frappe Text */
+        color: #c6d0f5;
       }
+
       #workspaces {
+        background-color: #252636;
         border-radius: 5px 0px 0px 5px;
         margin-left: 10px;
         padding-right: 4px;
       }
       #workspaces button {
-        color: #b5bfe2; /* Catppuccin Frappe Subtext1 */
+        color: #8ca0f3;
         padding: 0 5px;
       }
       #workspaces button.active {
-        color: #8ca0f3; /* Catppuccin Frappe Blue */
+        color: #e78284;
         font-weight: bold;
       }
       #workspaces button.urgent {
-        color: #e78284; /* Catppuccin Frappe Red */
+        color: #e78284;
       }
       #window {
+        background-color: #2d2e3f;
         border-radius: 0px 5px 5px 0px;
       }
+
       #network {
+        background-color: #3b4b49;
         border-radius: 5px 0px 0px 5px;
       }
+      #pulseaudio {
+        background-color: #4c4143;
+      }
+      #backlight {
+        background-color: #4a483f;
+      }
+      #battery {
+        background-color: #3d4a3e;
+      }
+      #language {
+        background-color: #39464d;
+      }
+      #keyboard-state {
+        background-color: #443f4b;
+      }
+      #tray {
+        background-color: #4a4247;
+      }
       #clock {
+        background-color: #4a3e3f;
         border-radius: 0px 5px 5px 0px;
         margin-right: 10px;
       }

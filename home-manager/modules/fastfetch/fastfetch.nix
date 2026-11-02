@@ -8,15 +8,15 @@
     {
         "$schema": "https://github.com",
         "logo": {
-            "source": "/home/weirdboot/.nixos-config/home-manager/modules/fastfetch/lily.png",
+            "source": "/home/weirdboot/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
             "type": "kitty-direct",
             "height": 12,
-            "width": 19,
+            "width": 22,
             "padding": {
                 "top": 1,
                 "left": 2,
                 "right": 3,
-                "bottom": 2
+                "bottom": 1
             }
         },
         "display": {
@@ -73,7 +73,6 @@
                 "type": "custom",
                 "format": "   \u001b[31m  \u001b[32m  \u001b[33m  \u001b[34m  \u001b[35m  \u001b[36m  \u001b[37m  \u001b[90m "
             },
-            "break"
         ]
     }
   '';

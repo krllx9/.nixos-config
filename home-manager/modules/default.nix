@@ -2,6 +2,7 @@
 {
   imports = [
     ./fastfetch/fastfetch.nix
+    ./shell/shell.nix
     ./packages.nix
     ./terminal.nix
     ./editor.nix    
@@ -11,5 +12,6 @@
     ./services.nix
     ./git.nix
     ./wlogout.nix
+    ./file_manager.nix
   ];
 }
