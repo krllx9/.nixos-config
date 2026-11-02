@@ -7,7 +7,7 @@
     papirus-icon-theme phinger-cursors
     seahorse gnupg celluloid imv
     wl-clipboard cliphist swaybg playerctl
-    btop vhs lazygit superfile
+    btop vhs lazygit carapace
     ripgrep fd bat nushell starship
   ];
 }

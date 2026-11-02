@@ -1,11 +1,10 @@
-{ config, pkgs, ... }:
+{... }:
 
 {
-  home.packages = with pkgs; [
-    nushell
-    starship
-    fastfetch
-  ];
+  programs.carapace = {
+    enable = true;
+    enableNushellIntegration = true;
+  };
 
   programs.nushell = {
     enable = true;
@@ -13,6 +12,7 @@
       
     configFile.text = ''
       $env.config.show_banner = false
+      
       $env.config.completions = {
         algorithm: "prefix"
         quick: true

@@ -13,5 +13,6 @@
     cascadia-code
     rubik
     font-awesome
+    jetbrains-mono
   ];
 }
