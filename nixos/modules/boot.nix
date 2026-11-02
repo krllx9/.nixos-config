@@ -3,10 +3,12 @@
 {
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.kernelPackages = pkgs.linuxPackages_zen;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   boot = {
     kernelParams = [
+      "amd_pstate=active"
+      "amdgpu.panel_power_savings=1"
       "quiet"
       "boot.shell_on_fail"
       "loglevel=3"

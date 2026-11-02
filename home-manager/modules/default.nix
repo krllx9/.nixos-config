@@ -12,6 +12,6 @@
     ./services.nix
     ./git.nix
     ./wlogout.nix
-    ./file_manager.nix
+    ./pdf_reader.nix
   ];
 }
