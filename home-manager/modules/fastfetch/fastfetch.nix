@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, ... }:
 {
   programs.fastfetch = {
     enable = true;
@@ -8,7 +8,7 @@
     {
         "$schema": "https://github.com",
         "logo": {
-            "source": "/home/weirdboot/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
+            "source": "${config.home.homeDirectory}/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
             "type": "kitty-direct",
             "height": 12,
             "width": 22,

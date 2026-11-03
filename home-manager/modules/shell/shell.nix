@@ -26,6 +26,7 @@
     envFile.text = ''
       $env.EDITOR = "hx"
       $env.VISUAL = "hx"
+      $env.PATH = ($env.PATH | prepend "/home/weirdboot/.cargo/bin")
     '';
   };
 

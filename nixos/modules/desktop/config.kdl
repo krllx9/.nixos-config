@@ -68,6 +68,13 @@ binds {
     Mod+T { spawn "Telegram"; }
     Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
 
+    Mod+KP_Add { 
+        spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a default_output -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4"; 
+    }
+    Mod+KP_Subtract { 
+        spawn "pkill" "-SIGINT" "-f" "gpu-screen-recorder"; 
+    }
+    
     Mod+Left { focus-column-left; }
     Mod+Right { focus-column-right; }
     Mod+Up { focus-window-up; }

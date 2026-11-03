@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ ... }:
 
 {
   imports =
@@ -15,7 +15,6 @@
     dates = "weekly";
     options = "--delete-older-than 7d";
   };
-
   documentation = {
     enable = false;
     doc.enable = false;
