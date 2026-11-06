@@ -4,6 +4,10 @@
   services.gvfs.enable = true; 
   services.tumbler.enable = true;
   services.power-profiles-daemon.enable = false;
+
+  security.tpm2.enable = false;
+  security.tpm2.pkcs11.enable = false;
+  security.tpm2.tctiEnvironment.enable = false;
   
   services.tlp = {
     enable = true;

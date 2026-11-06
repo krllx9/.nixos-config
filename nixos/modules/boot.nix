@@ -5,6 +5,8 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
+  boot.initrd.systemd.tpm2.enable = false;
+
   boot = {
     kernelParams = [
       "amd_pstate=active"

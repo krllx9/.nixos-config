@@ -9,7 +9,11 @@
   programs.nushell = {
     enable = true;
     loadSessionVariables = true;
-      
+
+    shellAliases = {
+      nrs = "sudo nixos-rebuild switch --flake ~/.nixos-config";
+    };
+          
     configFile.text = ''
       $env.config.show_banner = false
       

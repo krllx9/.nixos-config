@@ -3,6 +3,7 @@
     # User packages
     ungoogled-chromium thunar telegram-desktop abiword gnumeric
     seahorse gnupg celluloid imv obsidian thunar-archive-plugin
+    legcord
     # Programming languages packages
     cargo rustc rustfmt rust-analyzer lldb clang
     go gopls delve golangci-lint-langserver
