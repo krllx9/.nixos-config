@@ -3,7 +3,7 @@
     enable = true;    
 
     signing = {
-      key = "CA0CE95BF38C3827";
+      key = "7EF8666333B730EB";
       signByDefault = true;
     };
 
@@ -12,7 +12,7 @@
     settings = {
       user = {
         name = "Kirill Larionov";
-        email = "weirdboot@noreply.codeberg.org";
+        email = "345789758+weirdboot@users.noreply.github.com";
       };
 
       init.defaultBranch = "main";
@@ -21,7 +21,6 @@
       
       url = {
         "git@github.com:".insteadOf = "https://github.com";
-        "git@codeberg.org:".insteadOf = "https://codeberg.org";
       };
     };
   };
@@ -33,10 +32,6 @@
     settings = {
       "github.com" = {
         IdentityFile = "${config.home.homeDirectory}/.ssh/id_ed25519_github";
-        IdentitiesOnly = "yes";
-      };
-      "codeberg.org" = {
-        IdentityFile = "${config.home.homeDirectory}/.ssh/id_ed25519_codeberg";
         IdentitiesOnly = "yes";
       };
       "*" = {
