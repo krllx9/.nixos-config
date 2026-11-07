@@ -66,6 +66,7 @@ binds {
     Mod+Shift+Space { toggle-window-floating; }
     Mod+E { spawn "thunar"; }
     Mod+T { spawn "Telegram"; }
+    Mod+Z { spawn "zeditor"; }
     Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
 
     Mod+KP_Add { 

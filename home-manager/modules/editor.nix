@@ -29,4 +29,46 @@
       ];
     };
   };
+
+  programs.zed-editor = {
+    enable = true;
+    extensions = [ "nix" "rust" "toml" "html" "go" "sql" "serendipity" "material-icon-theme" ];
+    userSettings = {
+      theme = "Vitesse Refined Dark Soft";
+      icon_theme = "Material Icon Theme";
+      
+      hour_format = "hour24";
+      auto_update = false;
+      assistant.enabled = false;
+
+      telemetry = {
+        diagnostics = false;
+        metrics = false;
+      };
+
+      session = {
+        trust_all_worktrees = true;
+      };
+      
+      shell = "system";
+      terminal = {
+        font_family = "Cascadia Code NF";
+        font_size = 15;
+        env = {
+          TERM = "kitty";
+        };
+      };
+      
+      relative_line_numbers = "enabled";
+      line_height = "comfortable";
+
+      ui_font_family = "Rubik";
+      ui_font_size = 14;
+      ui_font_weight = 500;
+
+      buffer_font_family = "JetBrains Mono";
+      buffer_font_size = 16;
+      buffer_font_weight = 600;
+    };
+  };
 }
