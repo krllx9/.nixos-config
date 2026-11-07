@@ -9,6 +9,11 @@
         clipboard-provider = "wayland";
         idle-timeout = 15;
         completion-timeout = 15;
+        end-of-line-diagnostics = "warning";
+        inline-diagnostics = {
+          cursor-line = "disable";
+          other-lines = "disable";
+        };
       };
     };
     languages = {
