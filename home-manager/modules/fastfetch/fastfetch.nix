@@ -9,9 +9,9 @@
         "$schema": "https://github.com",
         "logo": {
             "source": "${config.home.homeDirectory}/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
-            "type": "kitty-direct",
+            "type": "sixel",
             "height": 12,
-            "width": 22,
+            "width": 26,
             "padding": {
                 "top": 1,
                 "left": 2,

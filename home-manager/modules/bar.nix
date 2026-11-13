@@ -89,61 +89,64 @@
         min-height: 0;
       }
       #waybar {
-        background-color: #1e1e2e;
+        background-color: #191d24;
       }
-  
       #workspaces, #window, #clock, #battery, #pulseaudio, #network, #language, #backlight, #keyboard-state, #tray {
         padding: 4px 10px;
         margin: 4px 0px;
-        color: #c6d0f5;
+        color: #e5e9f0;
       }
-
       #workspaces {
-        background-color: #252636;
+        background-color: #242933;
         border-radius: 5px 0px 0px 5px;
         margin-left: 10px;
         padding-right: 4px;
       }
       #workspaces button {
-        color: #8ca0f3;
+        color: #81a1c1;
         padding: 0 5px;
       }
       #workspaces button.active {
-        color: #e78284;
+        color: #88c0d0;
         font-weight: bold;
       }
       #workspaces button.urgent {
-        color: #e78284;
+        color: #bf616a;
       }
       #window {
-        background-color: #2d2e3f;
+        background-color: #2e3440;
         border-radius: 0px 5px 5px 0px;
       }
-
       #network {
-        background-color: #3b4b49;
+        background-color: #3d4d54;
         border-radius: 5px 0px 0px 5px;
       }
       #pulseaudio {
-        background-color: #4c4143;
+        background-color: #4b4752;
       }
       #backlight {
-        background-color: #4a483f;
+        background-color: #524d44;
       }
       #battery {
-        background-color: #3d4a3e;
+        background-color: #434f46;
       }
       #language {
-        background-color: #39464d;
+        background-color: #3c4756;
       }
       #keyboard-state {
-        background-color: #443f4b;
+        background-color: #474151;
+      }
+      #keyboard-state label {
+        margin-right: 6px;
+      }
+      #keyboard-state label:last-child {
+        margin-right: 0;
       }
       #tray {
-        background-color: #4a4247;
+        background-color: #4e4246;
       }
       #clock {
-        background-color: #4a3e3f;
+        background-color: #4b3d44;
         border-radius: 0px 5px 5px 0px;
         margin-right: 10px;
       }

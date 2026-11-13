@@ -3,7 +3,7 @@
     enable = true;    
 
     signing = {
-      key = "7EF8666333B730EB";
+      key = "264EE798849BB769";
       signByDefault = true;
     };
 

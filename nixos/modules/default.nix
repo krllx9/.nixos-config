@@ -10,5 +10,6 @@
     ./packages.nix
     ./desktop/desktop.nix
     ./hardware.nix
+    ./stylix.nix
   ];
 }

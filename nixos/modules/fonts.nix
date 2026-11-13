@@ -4,13 +4,12 @@
   fonts.fontconfig = {
     enable = true;
     defaultFonts = {
-      monospace = [ "Cascadia Code" ];
+      monospace = [ "JetBrains Mono" ];
       sansSerif = [ "Rubik" ];
     };
   };
 
   fonts.packages = with pkgs; [
-    cascadia-code
     rubik
     font-awesome
     jetbrains-mono

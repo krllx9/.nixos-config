@@ -1,13 +1,9 @@
-{ pkgs, ... }:
-
-{
+{ ... }: {
   programs.fuzzel = {
     enable = true;
     settings = {
-      main = {
-        font = "Rubik:style=Medium:size=12";
-      
-        terminal = "${pkgs.kitty}/bin/kitty"; 
+      main = {   
+        terminal = "foot";
       
         prompt = "❯   ";
         width = 40;
@@ -21,15 +17,15 @@
         fields = "filename,name,generic";
       };
     
-      colors = {
-        background = "24273aff";      # Base
-        text = "cad3f5ff";            # Text
-        match = "ed8796ff";           # Maroon
-        selection = "5b607eff";       # Surface2
-        selection-text = "cad3f5ff";  # Text
-        selection-match = "ed8796ff"; # Maroon
-        border = "b7bdf8ff";          # Lavender
-      };
+      # colors = {
+      #   background = "24273aff";      # Base
+      #   text = "cad3f5ff";            # Text
+      #   match = "ed8796ff";           # Maroon
+      #   selection = "5b607eff";       # Surface2
+      #   selection-text = "cad3f5ff";  # Text
+      #   selection-match = "ed8796ff"; # Maroon
+      #   border = "b7bdf8ff";          # Lavender
+      # };
 
       border = {
         width = 2;

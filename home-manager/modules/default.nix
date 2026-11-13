@@ -8,7 +8,7 @@
     ./editor.nix    
     ./launcher.nix
     ./bar.nix
-    ./customization.nix
+    ./xdg-settings.nix
     ./services.nix
     ./git.nix
     ./wlogout.nix

@@ -1,20 +1,19 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # User packages
-    ungoogled-chromium telegram-desktop abiword gnumeric
-    seahorse gnupg celluloid imv
-    marktext legcord
+    telegram-desktop abiword librewolf
+    seahorse gnupg celluloid imv marktext ddnet
     # Archiver && File Manager
-    thunar thunar-archive-plugin xarchiver zip unrar-free
+    pcmanfm xarchiver zip unrar-free
     # DEV packages
-    rustc cargo rustfmt rust-analyzer clang lldb
     go gopls delve golangci-lint golangci-lint-langserver
+    rustc cargo rustfmt rust-analyzer rustlings clang lldb
     nil nixd
     # Desktop environment    
     papirus-icon-theme phinger-cursors
     wl-clipboard cliphist swaybg playerctl gpu-screen-recorder
     # Shell utils
-    btop vhs lazygit carapace
+    btop vhs lazygit carapace yt-dlp
     ripgrep fd bat nushell starship
   ];
-}
+}   

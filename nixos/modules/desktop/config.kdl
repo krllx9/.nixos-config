@@ -42,8 +42,6 @@ window-rule {
 }
 
 window-rule {
-    match app-id="^Thunar$"
-    match app-id="^thunar$"
     match app-id="^org.telegram.desktop$"
     open-floating true
     default-column-width { fixed 900; }
@@ -56,15 +54,15 @@ spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
 spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"
 spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
 spawn-at-startup "mako"
-spawn-at-startup "sh" "-c" "swaybg -m fill -i /home/weirdboot/.nixos-config/nixos/modules/desktop/wallpaper.jpg"
+spawn-at-startup "sh" "-c" "swaybg -m fill -i /home/asus/.nixos-config/nixos/modules/desktop/wallpaper.jpg"
 
 binds {
-    Mod+Return { spawn "kitty"; }
+    Mod+Return { spawn "foot"; }
     Mod+D { spawn "fuzzel"; }
     Mod+Shift+Q { close-window; }
-    Mod+B { spawn "chromium"; }
+    Mod+B { spawn "librewolf"; }
     Mod+Shift+Space { toggle-window-floating; }
-    Mod+E { spawn "thunar"; }
+    Mod+E { spawn "pcmanfm"; }
     Mod+T { spawn "Telegram"; }
     Mod+Z { spawn "zeditor"; }
     Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
@@ -106,4 +104,8 @@ binds {
     XF86AudioPrev { spawn "playerctl" "previous"; }
     XF86AudioStop { spawn "playerctl" "stop"; }
     XF86PowerOff { spawn "wlogout"; }
+}
+
+hotkey-overlay {
+    skip-at-startup
 }

@@ -3,7 +3,7 @@
   programs.helix = {
     enable = true;
     settings = {
-      theme = "catppuccin_mocha";
+      # theme = "catppuccin_mocha";
       editor = {
         line-number = "relative";
         clipboard-provider = "wayland";
@@ -32,9 +32,9 @@
 
   programs.zed-editor = {
     enable = true;
-    extensions = [ "nix" "rust" "toml" "html" "go" "sql" "serendipity" "material-icon-theme" ];
+    extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "Git Firefly" "rust" "toml" ];
     userSettings = {
-      theme = "Vitesse Refined Dark Soft";
+      theme = "Everforest Dark Hard (material)";
       icon_theme = "Material Icon Theme";
       
       hour_format = "hour24";
@@ -52,23 +52,23 @@
       
       shell = "system";
       terminal = {
-        font_family = "Cascadia Code NF";
-        font_size = 15;
+        font_family = "JetBrains Mono";
+        font_size = 15.5;
         env = {
           TERM = "kitty";
         };
       };
-      
+
       relative_line_numbers = "enabled";
       line_height = "comfortable";
 
       ui_font_family = "Rubik";
-      ui_font_size = 14;
+      ui_font_size = 15.5;
       ui_font_weight = 500;
 
       buffer_font_family = "JetBrains Mono";
-      buffer_font_size = 16;
-      buffer_font_weight = 600;
+      buffer_font_size = 16.5;
+      buffer_font_weight = 550;
     };
   };
 }
