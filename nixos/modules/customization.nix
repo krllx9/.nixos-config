@@ -1,5 +1,12 @@
 { pkgs, ... }:
 {
+  fonts.packages = with pkgs; [
+    rubik
+    font-awesome
+    nerd-fonts.jetbrains-mono
+  ];
+
+
   stylix = {
     enable = true;
     autoEnable = true;
@@ -26,8 +33,8 @@
 
     fonts = {
       monospace = {
-        package = pkgs.jetbrains-mono;
-        name = "JetBrains Mono Bold";
+        package = pkgs.nerd-fonts.jetbrains-mono;
+        name = "JetBrainsMono NF SemiBold";
       };
       sansSerif = {
         package = pkgs.rubik;
