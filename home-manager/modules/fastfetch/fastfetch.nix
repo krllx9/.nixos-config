@@ -10,11 +10,11 @@
         "logo": {
             "source": "${config.home.homeDirectory}/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
             "type": "sixel",
-            "height": 12,
-            "width": 26,
+            "height": 10,
+            "width": 24,
             "padding": {
                 "top": 1,
-                "left": 2,
+                "left": 1,
                 "right": 3,
                 "bottom": 1
             }
@@ -23,7 +23,6 @@
             "separator": " -> "
         },
         "modules": [
-            "break",
             "break",
             {
                 "type": "title",

@@ -32,7 +32,7 @@
 
   programs.zed-editor = {
     enable = true;
-    extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "Git Firefly" "rust" "toml" ];
+    extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "git-firefly" "rust" "toml" ];
     userSettings = {
       theme = "Everforest Dark Hard (material)";
       icon_theme = "Material Icon Theme";
@@ -52,8 +52,9 @@
       
       shell = "system";
       terminal = {
-        font_family = "JetBrains Mono";
+        font_family = "JetBrainsMono NF SemiBold";
         font_size = 15.5;
+        font_weight = 550;
         env = {
           TERM = "kitty";
         };
@@ -66,7 +67,7 @@
       ui_font_size = 15.5;
       ui_font_weight = 500;
 
-      buffer_font_family = "JetBrains Mono";
+      buffer_font_family = "JetBrainsMono NF";
       buffer_font_size = 16.5;
       buffer_font_weight = 550;
     };

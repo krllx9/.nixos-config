@@ -1,8 +1,8 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # User packages
-    telegram-desktop abiword librewolf
-    seahorse gnupg celluloid imv marktext ddnet
+    telegram-desktop abiword librewolf gimp
+    seahorse gnupg celluloid imv marktext taterclient-ddnet
     # Archiver && File Manager
     pcmanfm xarchiver zip unrar-free
     # DEV packages
