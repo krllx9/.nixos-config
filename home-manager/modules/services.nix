@@ -5,6 +5,8 @@
     pinentry.package = pkgs.pinentry-gnome3;
   };
 
+  services.polkit-gnome.enable = true;
+
   services.mako = {
     enable = true;
   

@@ -4,6 +4,7 @@
   services.gvfs.enable = true; 
   services.tumbler.enable = true;
   services.power-profiles-daemon.enable = false;
+  services.udisks2.enable = true;
 
   security.tpm2.enable = false;
   security.tpm2.pkcs11.enable = false;

@@ -52,7 +52,7 @@
       
       shell = "system";
       terminal = {
-        font_family = "JetBrainsMono NF SemiBold";
+        font_family = "JetBrainsMono NF";
         font_size = 15.5;
         font_weight = 550;
         env = {
