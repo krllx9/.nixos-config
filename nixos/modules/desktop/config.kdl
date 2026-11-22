@@ -30,8 +30,6 @@ layout {
     }
 
     focus-ring {
-        active-color "#b4befe"
-        inactive-color "#45475a"
         width 3
     }
 }
@@ -41,24 +39,14 @@ window-rule {
     clip-to-geometry true
 }
 
-window-rule {
-    match app-id="^org.telegram.desktop$"
-    open-floating true
-    default-column-width { fixed 900; }
-    default-window-height { fixed 600; }
-}
-
-
-spawn-at-startup "waybar"
+spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
 spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
 spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"
-spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
-spawn-at-startup "mako"
-spawn-at-startup "sh" "-c" "swaybg -m fill -i /home/asus/.nixos-config/nixos/modules/desktop/wallpaper.jpg"
 
 binds {
+    Mod+Space { spawn "noctalia" "msg" "panel-open" "control-center"; }
     Mod+Return { spawn "foot"; }
-    Mod+D { spawn "fuzzel"; }
+    Mod+D { spawn "noctalia" "msg" "panel-open" "launcher"; }
     Mod+Shift+Q { close-window; }
     Mod+B { spawn "librewolf"; }
     Mod+Shift+Space { toggle-window-floating; }
@@ -68,8 +56,13 @@ binds {
     Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
 
     Mod+KP_Add { 
-        spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a default_output -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4"; 
+        spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";
     }
+    Mod+Alt+KP_Add {
+        
+        spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output|default_input' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";
+    }
+    
     Mod+KP_Subtract { 
         spawn "pkill" "-SIGINT" "-f" "gpu-screen-recorder"; 
     }
@@ -103,7 +96,7 @@ binds {
     XF86AudioNext { spawn "playerctl" "next"; }
     XF86AudioPrev { spawn "playerctl" "previous"; }
     XF86AudioStop { spawn "playerctl" "stop"; }
-    XF86PowerOff { spawn "wlogout"; }
+    XF86PowerOff { spawn "noctalia" "msg" "panel-toggle" "session"; }
 }
 
 hotkey-overlay {

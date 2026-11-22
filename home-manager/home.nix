@@ -1,10 +1,7 @@
 { ... }: {
-  stylix.targets = {
-    qt.enable = false;
-    zed.enable = false;
-    starship.enable = false;
-    waybar.enable = false;
-    rofi.enable = false;
+  home.sessionVariables = {
+    CC = "clang";
+    CXX = "clang++";
   };
     
   imports = [

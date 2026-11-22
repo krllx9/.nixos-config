@@ -3,7 +3,7 @@
   programs.helix = {
     enable = true;
     settings = {
-      # theme = "catppuccin_mocha";
+      theme = "noctalia";
       editor = {
         line-number = "relative";
         clipboard-provider = "wayland";
@@ -34,7 +34,7 @@
     enable = true;
     extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "git-firefly" "rust" "toml" ];
     userSettings = {
-      theme = "Everforest Dark Hard (material)";
+      theme = "Kiselevka Dark";
       icon_theme = "Material Icon Theme";
       
       hour_format = "hour24";

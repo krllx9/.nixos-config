@@ -2,9 +2,27 @@
 {
   xdg.portal = {
     enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = [ "gnome" ];
+    xdgOpenUsePortal = true;
+    extraPortals = [
+      pkgs.xdg-desktop-portal-gnome
+      pkgs.xdg-desktop-portal-gtk
+    ];
+    config = {
+      common.default = [ "gtk" ];
+      niri = {
+        default = [ "gnome" "gtk" ];
+        "org.freedesktop.impl.portal.ScreenCast" = [ "gnome" ];
+        "org.freedesktop.impl.portal.Screenshot" = [ "gnome" ];
+        "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ];
+      };
+    };
   };
   programs.niri.enable = true;
-  environment.etc."niri/config.kdl".source = ./config.kdl; 
+  environment.etc."niri/config.kdl".source = ./config.kdl;
+  environment.sessionVariables.NIXOS_OZONE_WL = "1";
+
+  programs.noctalia = {
+    enable = true;
+    systemd.enable = true;
+  };
 }

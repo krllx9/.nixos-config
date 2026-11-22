@@ -6,12 +6,11 @@
     ./packages.nix
     ./terminal.nix
     ./editor.nix    
-    ./launcher.nix
-    ./bar.nix
     ./xdg-settings.nix
     ./services.nix
     ./git.nix
-    ./wlogout.nix
     ./pdf_reader.nix
+    ./noctalia.nix
+    ./customization.nix
   ];
 }
