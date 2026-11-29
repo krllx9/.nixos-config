@@ -53,7 +53,7 @@ binds {
     Mod+E { spawn "pcmanfm"; }
     Mod+T { spawn "Telegram"; }
     Mod+Z { spawn "zeditor"; }
-    Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
+    Alt+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
 
     Mod+KP_Add { 
         spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";

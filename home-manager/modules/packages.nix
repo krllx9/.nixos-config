@@ -3,12 +3,11 @@
     # User packages
     telegram-desktop abiword librewolf pinta pwvucontrol vesktop
     seahorse gnupg celluloid imv marktext taterclient-ddnet persepolis
-    bruno
+    bruno 
     # Archiver && File Manager
     pcmanfm xarchiver zip unrar-free
     # DEV packages
-    go gopls delve golangci-lint golangci-lint-langserver
-    postgresql docker gnumake
+    go gopls delve golangci-lint golangci-lint-langserver gnumake
     rustc cargo rustfmt rust-analyzer rustlings clang lldb
     nil nixd
     # Desktop environment    

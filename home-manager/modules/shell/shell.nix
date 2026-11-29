@@ -1,6 +1,4 @@
-{... }:
-
-{
+{ config, ... }: {
   programs.carapace = {
     enable = true;
     enableNushellIntegration = true;
@@ -30,7 +28,8 @@
     envFile.text = ''
       $env.EDITOR = "hx"
       $env.VISUAL = "hx"
-      $env.PATH = ($env.PATH | prepend "/home/asus/.cargo/bin")
+      $env.PATH = ($env.PATH | prepend "${config.home.homeDirectory}/.cargo/bin")
+      $env.PATH = ($env.PATH | prepend "${config.home.homeDirectory}/go/bin")
     '';
   };
 

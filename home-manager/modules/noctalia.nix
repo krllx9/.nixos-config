@@ -35,6 +35,9 @@
       };
 
       bar = {
+        main = {
+          layer = "overlay";
+        };
         smart_auto_hide = true;
         auto_hide = false;
         auto_hide_reserve_space = false;
