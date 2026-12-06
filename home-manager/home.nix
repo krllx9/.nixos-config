@@ -1,7 +1,8 @@
-{ ... }: {
+{ pkgs, ... }: {
   home.sessionVariables = {
     CC = "clang";
     CXX = "clang++";
+    ORT_DYLIB_PATH = "${pkgs.onnxruntime}/lib/libonnxruntime.so";
   };
     
   imports = [

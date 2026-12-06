@@ -48,7 +48,7 @@ binds {
     Mod+Return { spawn "foot"; }
     Mod+D { spawn "noctalia" "msg" "panel-open" "launcher"; }
     Mod+Shift+Q { close-window; }
-    Mod+B { spawn "librewolf"; }
+    Mod+B { spawn "chromium"; }
     Mod+Shift+Space { toggle-window-floating; }
     Mod+E { spawn "pcmanfm"; }
     Mod+T { spawn "Telegram"; }

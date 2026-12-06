@@ -1,14 +1,15 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # User packages
-    telegram-desktop abiword librewolf pinta pwvucontrol vesktop
+    telegram-desktop abiword ungoogled-chromium pinta pwvucontrol vesktop
     seahorse gnupg celluloid imv marktext taterclient-ddnet persepolis
-    bruno 
+    bruno netron
     # Archiver && File Manager
     pcmanfm xarchiver zip unrar-free
     # DEV packages
     go gopls delve golangci-lint golangci-lint-langserver gnumake
     rustc cargo rustfmt rust-analyzer rustlings clang lldb
+    onnxruntime
     nil nixd
     # Desktop environment    
     papirus-icon-theme wl-clipboard cliphist playerctl

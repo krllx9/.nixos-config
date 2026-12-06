@@ -21,12 +21,18 @@
     };
   };
 
-  services.pipewire.extraConfig.pipewire-pulse."99-block-mic-volume" = {
-    "pulse.rules" = [
+  services.pipewire.wireplumber.extraConfig."99-block-mic-volume" = {
+    "access.rules" = [
       {
-        matches = [ { } ];
+        matches = [
+          { "application.process.binary" = "electron"; }
+          { "application.process.binary" = "vesktop"; }
+          { "application.process.binary" = "chromium"; }
+        ];
         actions = {
-          quirks = [ "block-source-volume" ];
+          update-props = {
+            "default_permissions" = "rx";
+          };
         };
       }
     ];
