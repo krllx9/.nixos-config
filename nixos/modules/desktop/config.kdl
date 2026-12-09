@@ -58,8 +58,7 @@ binds {
     Mod+KP_Add { 
         spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";
     }
-    Mod+Alt+KP_Add {
-        
+    Mod+Alt+KP_Add {        
         spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output|default_input' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";
     }
     

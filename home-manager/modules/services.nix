@@ -6,7 +6,6 @@
   };
 
   services.polkit-gnome.enable = true;
-  services.arrpc.enable = true;
 
   services.mako = {
     enable = true;

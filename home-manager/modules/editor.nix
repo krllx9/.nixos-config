@@ -32,7 +32,7 @@
 
   programs.zed-editor = {
     enable = true;
-    extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "git-firefly" "rust" "toml" ];
+    extensions = [ "nix" "html" "go" "sql" "material-icon-theme" "git-firefly" "rust" "toml" "zig" ];
     userSettings = {
       theme = "Kiselevka Dark";
       icon_theme = "Material Icon Theme";

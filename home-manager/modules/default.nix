@@ -9,7 +9,6 @@
     ./xdg-settings.nix
     ./services.nix
     ./git.nix
-    ./pdf_reader.nix
     ./noctalia.nix
     ./customization.nix
   ];
