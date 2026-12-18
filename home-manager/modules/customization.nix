@@ -1,4 +1,4 @@
-{ pkgs, config, ... }: {
+{ pkgs, ... }: {
   gtk = {
     enable = true;
 
@@ -16,14 +16,14 @@
       gtk-application-prefer-dark-theme = true;
     };
     gtk3.extraCss = ''
-      @import url("file://${config.home.homeDirectory}/.config/gtk-3.0/noctalia.css");
+      @import url("dank-colors.css");
     '';
 
     gtk4.extraConfig = {
       gtk-application-prefer-dark-theme = true;
     };
     gtk4.extraCss = ''
-      @import url("file://${config.home.homeDirectory}/.config/gtk-4.0/noctalia.css");
+      @import url("dank-colors.css");
     '';
   };
 

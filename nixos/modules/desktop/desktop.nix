@@ -21,8 +21,9 @@
   environment.etc."niri/config.kdl".source = ./config.kdl;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
-  programs.noctalia = {
+  programs.dux-shell = {
     enable = true;
-    systemd.enable = true;
+    systemd.enable = true; 
   };
+  programs.dux-shell.excludePackages = [ pkgs.cava ];
 }

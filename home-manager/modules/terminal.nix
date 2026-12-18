@@ -8,7 +8,7 @@
         dpi-aware = "no";
         pad = "10x10";
         font = "JetBrainsMono Nerd Font:size=13:weight=semibold";
-        include = "~/.config/foot/themes/noctalia";
+        include = "~/.config/foot/dank-colors.ini";
       };
 
       bell = {

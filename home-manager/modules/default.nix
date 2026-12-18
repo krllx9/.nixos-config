@@ -9,7 +9,7 @@
     ./xdg-settings.nix
     ./services.nix
     ./git.nix
-    ./noctalia.nix
     ./customization.nix
+    ./ddnet.nix
   ];
 }

@@ -1,3 +1,7 @@
+spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
+spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
+spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"
+
 input {
     disable-power-key-handling
     keyboard {
@@ -39,21 +43,14 @@ window-rule {
     clip-to-geometry true
 }
 
-spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "NIRI_SOCKET"
-spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist store"
-spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist store"
-
 binds {
-    Mod+Space { spawn "noctalia" "msg" "panel-open" "control-center"; }
     Mod+Return { spawn "foot"; }
-    Mod+D { spawn "noctalia" "msg" "panel-open" "launcher"; }
     Mod+Shift+Q { close-window; }
     Mod+B { spawn "chromium"; }
     Mod+Shift+Space { toggle-window-floating; }
     Mod+E { spawn "pcmanfm"; }
     Mod+T { spawn "Telegram"; }
     Mod+Z { spawn "zeditor"; }
-    Alt+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
 
     Mod+KP_Add { 
         spawn "sh" "-c" "gpu-screen-recorder -w portal -c mp4 -q high -a 'default_output' -o ~/Videos/Recording-$(date +%Y-%m-%d_%H-%M-%S).mp4";
@@ -84,6 +81,11 @@ binds {
     Print { screenshot; }
     Mod+Print { screenshot-screen; }
 
+    Mod+Space { spawn "dms" "ipc" "call" "control-center" "toggle"; }
+    Mod+D { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Alt+V { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
+    XF86PowerOff { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
+
     XF86MonBrightnessUp { spawn "brightnessctl" "set" "5%+"; }
     XF86MonBrightnessDown { spawn "brightnessctl" "set" "5%-"; }
     XF86AudioRaiseVolume { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+"; }
@@ -95,7 +97,6 @@ binds {
     XF86AudioNext { spawn "playerctl" "next"; }
     XF86AudioPrev { spawn "playerctl" "previous"; }
     XF86AudioStop { spawn "playerctl" "stop"; }
-    XF86PowerOff { spawn "noctalia" "msg" "panel-toggle" "session"; }
 }
 
 hotkey-overlay {
