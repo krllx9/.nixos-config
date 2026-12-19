@@ -1,4 +1,5 @@
 { config, ... }:
+# Variables
 let
   home = config.home.homeDirectory;
 
@@ -12,6 +13,7 @@ let
   md      = "marktext.desktop";
 in
 {
+  # User dirs
   xdg.userDirs = {
     enable = true;
     createDirectories = true;
@@ -27,6 +29,15 @@ in
     videos    = "${home}/Videos";
   };
 
+  # User shortcuts
+  xdg.desktopEntries.warthunder = {
+    name = "War Thunder";
+    exec = "${home}/Games/WarThunder/launcher";
+    icon = "${home}/Games/WarThunder/launcher.ico";
+    categories = [ "Game" ];
+    terminal = false;
+  };
+  
   xdg.desktopEntries.google-docs = {
     name = "Google Docs";
     exec = "chromium --app=https://docs.google.com/document/";
@@ -34,6 +45,7 @@ in
     categories = [ "Office" ];
   };
 
+  # XDG Mime settings
   xdg = {
     enable = true;
     mime.enable = true;

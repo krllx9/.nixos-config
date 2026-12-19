@@ -12,7 +12,7 @@
     settings = {
       user = {
         name = "Kirill Larionov";
-        email = "345789758+weirdboot@users.noreply.github.com";
+        email = "kirill.a.larionov@gmail.com";
       };
 
       init.defaultBranch = "main";

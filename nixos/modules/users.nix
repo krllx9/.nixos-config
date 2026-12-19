@@ -3,11 +3,11 @@
   security.polkit.enable = true;
   security.rtkit.enable = true;
 
-  virtualisation.docker.enable = true;
+  # virtualisation.docker.enable = true;
   
   users.users."asus" = {
     isNormalUser = true;
-    extraGroups = [ "networkmanager" "wheel" "video" "audio" "input" "dialout" "plugdev" "docker" ];
+    extraGroups = [ "networkmanager" "wheel" "video" "audio" "input" "dialout" "plugdev" ];
     shell = pkgs.nushell;
   };
 }
