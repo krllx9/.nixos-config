@@ -1,6 +1,4 @@
-{ pkgs, config, lib, ... }:
-
-{
+{ config, lib, username, ... }: {
   services.gvfs.enable = true; 
   services.tumbler.enable = true;
   services.upower.enable = true;
@@ -16,7 +14,7 @@
     settings = {
       default_session = {
         command = "${config.programs.niri.package}/bin/niri-session";
-        user = "asus";
+        user = username;
       };
     };
   };
@@ -50,29 +48,6 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
-
-  # services.postgresql = {
-  #   enable = true;
-  #   package = pkgs.postgresql;
-  #   enableTCPIP = true;
-  #   ensureDatabases = [ "asus" ];
-  #   ensureUsers = [
-  #     {
-  #       name = "asus";
-  #       ensureDBOwnership = true;
-  #     }
-  #   ];
-  #   settings = {
-  #     port = 5432;
-  #     max_connections = 100;
-  #     shared_buffers = "256MB";
-  #   };
-  #   authentication = pkgs.lib.mkOverride 10 ''
-  #     local all all trust
-  #     host  all all 127.0.0.1/32 scram-sha-256
-  #     host  all all ::1/128       scram-sha-256
-  #   '';
-  # };
 
   documentation.man.cache.enable = false;
   services.nscd.enable = false;

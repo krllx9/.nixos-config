@@ -1,7 +1,7 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # User packages
-    telegram-desktop abiword ungoogled-chromium pinta pwvucontrol discord
+    telegram-desktop abiword ungoogled-chromium pinta pwvucontrol vesktop
     seahorse gnupg celluloid imv marktext bruno
     # Archiver && File Manager
     pcmanfm xarchiver zip unrar-free

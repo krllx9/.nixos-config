@@ -1,5 +1,5 @@
 {
-  description = "NixOS asus configuration";
+  description = "NixOS configuration";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -10,10 +10,17 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager }: {
+  outputs = { nixpkgs, home-manager, ... }:
+# SPECIFY NAME HERE BRO!
+  let
+    system = "x86_64-linux";
+    username = "asus";
+  in {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
-
+      inherit system;
+      specialArgs = {
+        inherit username;
+      };
       modules = [
         ./nixos/configuration.nix
         home-manager.nixosModules.home-manager
@@ -21,7 +28,11 @@
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.backupFileExtension = "backup";
-          home-manager.users.asus = import ./home-manager/home.nix;
+
+          home-manager.extraSpecialArgs = {
+            inherit username;
+          };
+          home-manager.users.${username} = import ./home-manager/home.nix;
         }
       ];
     };
