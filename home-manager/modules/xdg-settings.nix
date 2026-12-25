@@ -5,12 +5,13 @@ let
 
   browser = "chromium-browser.desktop";
   files   = "pcmanfm.desktop";
-  archive = "xarchiver.desktop";
+  archive = "engrampa.desktop";
   editor  = "dev.zed.Zed.desktop";
   images  = "imv.desktop";
   player  = "io.github.celluloid_player.Celluloid.desktop";
   office  = "abiword.desktop";
   md      = "marktext.desktop";
+  pdf     = "org.pwmt.zathura.desktop";
 in
 {
   # User dirs
@@ -58,7 +59,7 @@ in
         "application/xhtml+xml" = browser;
         "x-scheme-handler/http" = browser;
         "x-scheme-handler/https" = browser;
-        "application/pdf" = browser;
+        "application/pdf" = pdf;
 
         "inode/directory" = files;
 
@@ -101,7 +102,7 @@ in
         "application/vnd.oasis.opendocument.text" = office;
 
         "x-scheme-handler/tg" = "org.telegram.desktop.desktop";
-        "x-scheme-handler/discord" = "discord.desktop";
+        "x-scheme-handler/discord" = "vesktop.desktop";
       };
     };
   };

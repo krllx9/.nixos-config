@@ -15,7 +15,10 @@
         email = "kirill.a.larionov@gmail.com";
       };
 
-      init.defaultBranch = "main";
+      init = {
+        defaultBranch = "main";
+        defaultObjectFormat = "sha256";
+      };
       pull.rebase = true;
       core.editor = "hx";
       

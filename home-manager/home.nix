@@ -5,6 +5,8 @@
     EDITOR = "hx";
     BROWSER = "chromium";
   };
+
+  home.file."Pictures/Wallpapers".source = ../assets/wallpapers;
     
   imports = [
     ./modules/default.nix

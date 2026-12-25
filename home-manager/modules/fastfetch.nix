@@ -1,4 +1,4 @@
-{ config, ... }:
+{ self, ... }:
 {
   programs.fastfetch = {
     enable = true;
@@ -8,7 +8,7 @@
     {
         "$schema": "https://github.com",
         "logo": {
-            "source": "${config.home.homeDirectory}/.nixos-config/home-manager/modules/fastfetch/NixOS.png",
+            "source": "${self}/assets/fastfetch/NixOS.png",
             "type": "sixel",
             "height": 10,
             "width": 24,

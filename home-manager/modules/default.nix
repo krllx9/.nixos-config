@@ -1,8 +1,8 @@
 { ... }:
 {
   imports = [
-    ./fastfetch/fastfetch.nix
-    ./shell/shell.nix
+    ./fastfetch.nix
+    ./shell.nix
     ./packages.nix
     ./terminal.nix
     ./editor.nix    

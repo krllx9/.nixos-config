@@ -10,8 +10,8 @@
     };
   };
 
-  outputs = { nixpkgs, home-manager, ... }:
-# SPECIFY NAME HERE BRO!
+  outputs = { nixpkgs, home-manager, self, ... }:
+# SPECIFY NAME AND ARCHITECTURE HERE BRO!
   let
     system = "x86_64-linux";
     username = "asus";
@@ -30,7 +30,7 @@
           home-manager.backupFileExtension = "backup";
 
           home-manager.extraSpecialArgs = {
-            inherit username;
+            inherit self username;
           };
           home-manager.users.${username} = import ./home-manager/home.nix;
         }
