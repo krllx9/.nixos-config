@@ -8,7 +8,7 @@
     ./users.nix
     ./services.nix
     ./packages.nix
-    ./desktop/desktop.nix
+    ./desktop.nix
     ./fonts.nix
   ];
 }

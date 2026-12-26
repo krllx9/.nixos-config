@@ -46,6 +46,13 @@ in
     categories = [ "Office" ];
   };
 
+  xdg.desktopEntries.youtube-music = {
+    name = "YouTube Music";
+    exec = "chromium --app=https://music.youtube.com";
+    icon = "multimedia-audio-player";
+    categories = [ "Audio" "Player" ];
+  };
+  
   # XDG Mime settings
   xdg = {
     enable = true;

@@ -18,7 +18,7 @@
     };
   };
   programs.niri.enable = true;
-  environment.etc."niri/config.kdl".source = ./config.kdl;
+  environment.etc."niri/config.kdl".source = ../../assets/niri.kdl;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
   programs.dux-shell = {
