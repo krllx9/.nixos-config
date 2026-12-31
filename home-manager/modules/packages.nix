@@ -10,7 +10,6 @@
     rustc cargo rustfmt rust-analyzer
     clang lldb
     nil nixd
-    zig zls
     # Desktop environment    
     papirus-icon-theme wl-clipboard cliphist playerctl
     # Shell utils
